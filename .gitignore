@@ -1,0 +1,39 @@
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*api_keys.json
+secrets/
+credentials/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Downloaded models
+*.gguf
+*.safetensors
+*.bin
+
+# Archives
+*.zip
+Mark-LVII-main/config/api_keys.json
+Mark-LVII-main/.vs/
+Mark-LVII-main/__pycache__/
+Mark-LVII-main/.venv/
